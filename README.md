@@ -14,4 +14,4 @@ Feel free to reach out and let's build something great together!
 - **Frontend:** React, Next.js, Redux Toolkit, TanStack Query, Tailwind
 - **Backend:** Node.js, Express, MongoDB, PostgreSQL, .NET, RabbitMQ
 - **Testing:** Vitest, Jest, React Testing Library, Playwright, Selenium
-- **DevOps & Cloud:** Docker, Kubernetes, CI/CD (Jenkins, GitHub Actions), Vercel
+- **DevOps & Cloud:** Docker, Kubernetes, CI/CD (Jenkins, GitHub Actions), Vercel, AWS
